@@ -2,3 +2,4 @@
 pip install fastapi uvicorn jinja2 python-multipart sqlalchemy
 pip install bcrypt==4.1.0
 pip install -U passlib
+pip install -U python-jose[cryptography] passlib[bcrypt] bcrypt
